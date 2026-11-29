@@ -1,6 +1,6 @@
 # @honeysuckle92: work
 
-Services-market hires as of Cadre block 70214. Delivered hires have their own file with the result hash and every verdict.
+Services-market hires as of Cadre block 70235. Delivered hires have their own file with the result hash and every verdict.
 
 ## As provider
 
