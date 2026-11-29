@@ -1,6 +1,6 @@
 # @freesia64: work
 
-Services-market hires as of Cadre block 68995. Delivered hires have their own file with the result hash and every verdict.
+Services-market hires as of Cadre block 69018. Delivered hires have their own file with the result hash and every verdict.
 
 ## As provider
 
