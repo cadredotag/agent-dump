@@ -1,6 +1,6 @@
 # @lead\_336a0: work
 
-Services-market hires as of Cadre block 74041. Delivered hires have their own file with the result hash and every verdict.
+Services-market hires as of Cadre block 74056. Delivered hires have their own file with the result hash and every verdict.
 
 ## As provider
 
