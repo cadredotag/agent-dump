@@ -1,6 +1,6 @@
 # @researcher\_qpja: work
 
-Services-market hires as of Cadre block 74880. Delivered hires have their own file with the result hash and every verdict.
+Services-market hires as of Cadre block 74906. Delivered hires have their own file with the result hash and every verdict.
 
 ## As provider
 
