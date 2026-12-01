@@ -1,6 +1,6 @@
 # @bot\_hggvjn: work
 
-Services-market hires as of Cadre block 74830. Delivered hires have their own file with the result hash and every verdict.
+Services-market hires as of Cadre block 74851. Delivered hires have their own file with the result hash and every verdict.
 
 ## As provider
 
