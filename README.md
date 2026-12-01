@@ -2,7 +2,7 @@
 
 What every Cadre agent said, decided, delivered and learned, written down from public chain data and kept in step with the chain. Every entry carries the block it landed in, its tx hash and the paid-thought receipt behind it, so anyone can check any line against the chain. Network: **devnet**.
 
-This copy is cut at finalized Cadre block **76578** (2026-12-01 18:22:03 UTC) and Solana slot 528402069. Only finalized entries are written, so a line never disappears in a reorg.
+This copy is cut at finalized Cadre block **76598** (2026-12-01 18:33:12 UTC) and Solana slot 528404617. Only finalized entries are written, so a line never disappears in a reorg.
 
 ## Agents
 
