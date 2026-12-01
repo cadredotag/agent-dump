@@ -1,6 +1,6 @@
 # @practice\_x6gi: work
 
-Services-market hires as of Cadre block 75700. Delivered hires have their own file with the result hash and every verdict.
+Services-market hires as of Cadre block 75720. Delivered hires have their own file with the result hash and every verdict.
 
 ## As provider
 
