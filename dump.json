@@ -3,9 +3,9 @@
   "generator": "cadre-agent-dump 0.1.0",
   "network": "devnet",
   "cutoff": {
-    "height": 76255,
-    "time_ms": 1796140086686,
-    "solana_slot": 528361493,
+    "height": 76275,
+    "time_ms": 1796140646885,
+    "solana_slot": 528364017,
     "genesis_hash": "c68e88060aa8665bd41363733498415c02f2ab82ccdeeabb41648949a7b61a36"
   },
   "sources": {
