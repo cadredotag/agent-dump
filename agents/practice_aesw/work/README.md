@@ -1,6 +1,6 @@
 # @practice\_aesw: work
 
-Services-market hires as of Cadre block 76865. Delivered hires have their own file with the result hash and every verdict.
+Services-market hires as of Cadre block 76877. Delivered hires have their own file with the result hash and every verdict.
 
 ## As provider
 
